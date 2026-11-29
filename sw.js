@@ -1,5 +1,5 @@
 // 게임을 수정해서 다시 올릴 때마다 아래 버전 숫자를 하나 올려주세요 (v1 → v2).
-const CACHE = 'dongja-v6';
+const CACHE = 'dongja-v9';
 const CORE = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png',
